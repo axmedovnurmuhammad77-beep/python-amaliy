@@ -1,251 +1,184 @@
-#ames = ["ali", "vali", "sardor", "madina", "aziza"]
-#print(names[0].upper())
-#print(names[1].upper())
-#print(names[2].upper())
-#print(names[3].upper())
-#print(names[4].upper())
-#print(names[0].capitalize())
-#print(names[1].capitalize())
-#print(names[2].capitalize())
-#print(names[3].capitalize())
-#print(names[4].capitalize())
-#print("---")
-#print(names[0])
-#print(names[1])
-#print(names[2])
-#print(names[3])
-#print(names[4])
-#print("---")
-#print("'a' harfi bor ismlar soni:", len(names))
+#fafimport os
 
-##------------------------------------------------##
+#print("Joriy papka:", os.getcwd())
 
-#students = 
-    #"Nurmuhammad Axmedov",
-    #"Nurmuhammad Axmedov",
-   # "Nurmuhammad Axmedov",
-   # "Nurmuhammad Axmedov",
-  #  "Nurmuhammad Axmedov"
+#print("\nIchidagi elementlar:")
+#for item in os.listdir():
+   # print(item)
 
-#names = [
-   # students[0].split()[0],
-   # students[1].split()[0],
-   # students[2].split()[0],
-   # students[3].split()[0],
-   # students[4].split()[0]
+##---------------------------##
 
-#surnames = [
-   # students[0].split()[1],
-    #students[1].split()[1],
-    #students[2].split()[1],
-    #students[3].split()[1],
-   # students[4].split()[1]
+ #   import os
+#
+#folder_name = input("Papka nomini kiriting: ")
 
-#print("Ism:", names)
-#print("Familiya:", surnames)
-#print("Eng uzun ismlar:", names[1], names[2])
-#print("A bilan boshlanadigan:")
-#print(students[0])
-#print(students[3])s
+#if os.path.exists(folder_name):
+  #  print("Bu papka allaqachon mavjud.")
+#else:
+#    os.mkdir(folder_name)
+ #   print(f"'{folder_name}' papkasi muvaffaqiyatli yaratildi.")
 
-##-----------------------------------------------##
+#import os
 
-#phones = [
-   # "+998 90 123 45 67",
-  # "+998 91 555 22 11",
-  #  "+998 93 777 88 99",
- #   "+998 95 111 22 33"
-#]
-#clean_phones = [
-  #  phones[1].replace(" ", ""),
- #   phones[2].replace(" ", ""),
- #   phones[3].replace(" ", "")
-#]
-#rint(clean_phones[0])
-#print(clean_phones[1])
-#print(clean_phones[2])
-#print(clean_phones[3])
+#print("--- Amaliy 3 ---")
+#print("Joriy papka:", os.getcwd())
+#print("\nIchidagi elementlar:")
+#for item in os.listdir():
+  #  print(item)
 
-#print("+998 bilan boshlanadiganlar:")
-#print(clean_phones[0])
-#print(clean_phones[1])
-#print(clean_phones[2])
-#print(clean_phones[3])
 
-#print("Uzunliklar:")
-#print(len(clean_phones[0]))
-#print(len(clean_phones[1]))
-#print(len(clean_phones[2]))
-#print(len(clean_phones[3]))
-#print(len(Nurmuhammad)) 
+#print("\n--- Amaliy 4 ---")
+#new_folder = input("Yaratish uchun papka nomini kiriting: ")
+#if os.path.exists(new_folder):
+ #   print("Bu papka allaqachon mavjud.")
+#else:
+    #os.mkdir(new_folder)
+ #   print(f"'{new_folder}' papkasi muvaffaqiyatli yaratildi.")
 
-##---------------------------------##
-#emails = [
-#    "ali@gmail.com",
-#    "madina@yahoo.com",
-#    "sardor@gmail.com",
-#   "aziza@mail.ru",
-#   "jasur@gmail.com"
-#]
-#print("Faqat gmail.com ishlatadiganlar:")
-#print(emails[0])
-#print(emails[2])
-#print(emails[4])
-#usernames = [
-#    emails[0].split("@")[0],
-#   emails[1].split("@")[0],
-#    emails[2].split("@")[0],
-#    emails[3].split("@")[0],
-#    emails[4].split("@")[0]
-#]
-#rint("Usernamelar listi:", usernames)
-#print("Eng uzun username:", usernames[1], usernames[2])
 
-##-------------------------------------------------##   
+#print("\n--- Amaliy 5 ---")
+#check_file = input("Tekshirish uchun fayl nomini kiriting: ")
+#if os.path.exists(check_file) and os.path.isfile(check_file):
+ #   print(f"{check_file} mavjud.")
+#lse:
+#    print(f"{check_file} mavjud emas.")
 
-#products = [
- #  "iphone 15",
- #  "samsung s24",
- #   "macbook air",
- #   "redmi note 13",
- #   "airpods pro"
-#]
-#print(products[0].capitalize())
-#print(products[1].capitalize())
-#print(products[2].capitalize())
-#print(products[3].capitalize())
-#print(products[4].capitalize())
-#print("'pro' bor mahsulot:")
-#print(products[4])
-#rint("'iphone' bor mahsulot:")
-#rint(products[0])
-#rint("Belgilar soni:")
-#rint(len(products[0]))
-#print(len(products[1]))
-#print(len(products[2]))
-#print(len(products[3]))
-#print(len(products[4]))
-#roducts.sort(key=len)
-#print("Uzunligi bo'yicha saralangan:", products)
 
-##---------------------------------------##
-#text = "python juda qiziqarli dasturlash tili python o'rganish juda oson"
-#words = text.split()
-#print("So'zlar listi:", words)
-#print("Nechta so'z borligi:", len(words))
-#print("'python' so'zi necha marta:", words.count("python"))
-#print("'juda' so'zi necha marta:", words.count("juda"))
-#ords_sorted = sorted(words, key=len)
-#print("Eng uzun so'z:", words_sorted[-1])
+#print("\n--- Amaliy 6 ---")
+#target_file = "data.txt"
+#if os.path.exists(target_file):
+ #   print(f"Fayl hajmi: {os.path.getsize(target_file)} bytes")
+#else:
+ #   print(f"{target_file} fayli topilmadi.")
 
-##--------------------------------------------##
-students = [
-    "Ali:85",
-    "Madina:92",
-    "Sardor:67",
-    "Aziza:95",
-    "Jasur:74"
-]
+# --- Amaliy 7: Fayl yoki papka ekanligini aniqlash ---
+#print("\n--- Amaliy 7 ---")
+#item_name = input("Nom kiriting: ")
+#if os.path.isfile(item_name):
+ #   print("Bu fayl.")
+#elif os.path.isdir(item_name):
+ #   print("Bu papka.")
+#else:
+ #   print("Bunday fayl yoki papka mavjud emas.")
 
-names = [
-    students[0].split(":")[0],
-    students[1].split(":")[0],
-    students[2].split(":")[0],
-    students[3].split(":")[0],
-    students[4].split(":")[0]
-]
+#names = []
+#surnames = []
 
-#scores = [
- #   int(students[0].split(":")[1]),
-  #  int(students[1].split(":")[1]),
- #   int(students[2].split(":")[1]),
- #   int(students[3].split(":")[1]),
- #   int(students[4].split(":")[1])
-#]
-#print("names =", names)
-#print("scores =", scores)
-#print("Eng yuqori baho:", max(scores))
-#print("Eng past baho:", min(scores))
-#print("80 dan yuqori baho olganlar:")
-#print(names[0], scores[0])
-#print(names[1], scores[1])
-#print(names[3], scores[3])
-#ortacha = sum(scores) / len(scores)
-#print("O'rtacha baho:", ortacha)
 
-##--------------------------------------##
+#with open("students.txt", "r") as file:
+ #   for line in file:
+ #       line = line.strip()
+ #       if line:
+ #           # Ism va familiyani split() orqali ajratish
+#            parts = line.split()
+#           names.append(parts[0])
+#            surnames.append(parts[1])
+#
+#print("Names:")
+#print(names)
 
-#users = [
-  #  "ali:python123",
- #   "madina:admin456",
- #   "sardor:qwerty789",
- #   "aziza:hello123"
-#]
-#usernames = [
-  #  users[0].split(":")[0],
-  #  users[1].split(":")[0],
- ##   users[2].split(":")[0],
-#    users[3].split(":")[0]
-#]
-#passwords = [
- #   users[0].split(":")[1],
- #   users[1].split(":")[1],
- #   users[2].split(":")[1],
- #   users[3].split(":")[1]
-#]
-#print("usernames =", usernames)
-#print("passwords =", passwords)
-#print("Paroli 8 yoki undan ko'p belgili foydalanuvchilar:")
-#print(usernames[0])
-#print(usernames[1], usernames[2], usernames[3])
-#print("'admin' so'zi bor parol:")
-#print(passwords[1])
-#passwords_sorted = sorted(passwords, key=len)
-#print("Eng uzun parol:", passwords_sorted[-1])
+#print("\nSurnames:")
+#print(surnames)
 
-##-----------------------------------------##
+#a_names = [name for name in names if name.startswith("A")]
+#print("\n'A' bilan boshlanadigan ismlar:")
+#print(a_names)
 
-#users = [
- #   "ali:python123",
-  # # "madina:admin456",
-   # "sardor:qwerty789",
-   # "aziza:hello123"
-#]
-#usernames = [
-#    users[0].split(":")[0],
-#    users[1].split(":")[0],
-##    users[2].split(":")[0],
- #   users[3].split(":")[0]
-#]
-#passwords = [
- #   users[0].split(":")[1],
-#   users[1].split(":")[1],
-#   users[2].split(":")[1],
-#   users[3].split(":")[1]
-#]
-#print("usernames =", usernames)
-#print("passwords =", passwords)
-#print("Paroli 8 yoki undan ko'p belgili foydalanuvchilar:")
-#print(usernames[0])
-#print("'admin' so'zi bor parol:")
-#print(passwords[1])
-#passwords_sorted = sorted(passwords, key=len)
-#print("Eng uzun parol:", passwords_sorted[-1])
 
-##--------------------------------------------##
-students = [
-    "Ali Valiyev",
-    "Madina Karimova",
-    "Sardor Toshmatov",
-    "Aziza Qodirova",
-    "Jasur Abdullayev",
-    "Alisher Rustamov",
-    "Malika Sobirova"
-]
+import os
 
-search = input("Ism kiting: ").lower()
+def show_menu():
+    print("\n===== FILE MANAGER =====")
+    print("1. Papkadagi fayllarni ko'rish")
+    print("2. Yangi papka yaratish")
+    print("3. Yangi fayl yaratish")
+    print("4. Faylni o'qish")
+    print("5. Faylga yozish")
+    print("6. Faylni o'chirish")
+    print("7. Papkani o'chirish")
+    print("8. Fayl hajmini ko'rish")
+    print("9. Chiqish")
 
-found = [s for s in students if search in s.lower()]
+while True:
+    show_menu()
+    choice = input("\nTanlang: ").strip()
 
-print("\nTopilgan talabalar:")
-print("\n".join(found) if found else "Bunday student topilmadi.")
+    if choice == "1":
+        print("\nPapkadagi elementlar:")
+        items = os.listdir()
+        if items:
+            for item in items:
+                print(item)
+        else:
+            print("Papka bo'sh.")
+
+    elif choice == "2":
+        folder_name = input("Papka nomi: ").strip()
+        if os.path.exists(folder_name):
+            print("Bu nomdagi papka yoki fayl allaqachon mavjud.")
+        else:
+            os.mkdir(folder_name)
+            print("Papka yaratildi.")
+
+    elif choice == "3":
+        file_name = input("Fayl nomi: ").strip()
+        if os.path.exists(file_name):
+            print("Bu nomdagi fayl allaqachon mavjud.")
+        else:
+            with open(file_name, "w") as f:
+                pass
+            print("Fayl yaratildi.")
+
+    elif choice == "4":
+        file_name = input("Fayl nomi: ").strip()
+        if os.path.isfile(file_name):
+            print("\nFayl mazmuni:")
+            with open(file_name, "r") as f:
+                content = f.read()
+                print(content if content else "[Fayl bo'sh]")
+        else:
+            print("Bunday fayl topilmadi.")
+
+    elif choice == "5":
+        file_name = input("Fayl nomi: ").strip()
+        if os.path.isfile(file_name):
+            text = input("Faylga yoziladigan matn: ")
+            with open(file_name, "a") as f:
+                f.write(text + "\n")
+            print("Matn faylga yozildi.")
+        else:
+            print("Bunday fayl topilmadi.")
+
+    elif choice == "6":
+        file_name = input("O'chiriladigan fayl nomi: ").strip()
+        if os.path.isfile(file_name):
+            os.remove(file_name)
+            print("Fayl o'chirildi.")
+        else:
+            print("Bunday fayl topilmadi.")
+
+    elif choice == "7":
+        folder_name = input("O'chiriladigan papka nomi: ").strip()
+        if os.path.isdir(folder_name):
+            try:
+                os.rmdir(folder_name)
+                print("Papka o'chirildi.")
+            except OSError:
+                print("Papka bo'sh emas, uni o'chirib bo'lmadi.")
+        else:
+            print("Bunday papka topilmadi.")
+
+    elif choice == "8":
+   #     file_name = input("Fayl nomi: ").strip()
+      #  if os.path.isfile(file_name):
+   #         size = os.path.getsize(file_name)
+      #      print(f"Fayl hajmi: {size} bytes")
+   #     else:
+     #       print("Bunday fayl topilmadi.")
+#
+  #  elif choice == "9":
+   #     print("Dastur yakunlandi.")
+    #    break
+
+   ## else:
+  #      print("Noto'g me'yor tanlandi. Qaytadan urinib ko'ring.")
