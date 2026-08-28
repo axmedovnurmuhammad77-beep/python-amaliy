@@ -1,0 +1,82 @@
+# # # ##def calculator(a, b, operation):
+# # #  ##   try:
+# # #   ##      if operation == '+':
+# # #   ##          return a + b
+# # #    ##     elif operation == '-':
+# # #     ##        return a - b
+# # #     ##    elif operation == '*':
+# # #     ##        return a * b
+# # #     ##    elif operation == '/':
+# # #  ##           return a / b
+# # #        # else:
+# # #     #        return "Noma'lum amal!"
+# # #   #  except ZeroDivisionError:
+# # #   #      return "Xatolik: Nolga bo'lish mumkin emas!"
+# # #    # except TypeError:
+# # #    #     return "Xatolik: kiritilgan qiymatlar son bo'lishi kerak!"
+    
+# # # #def split_name():
+# # #    # try:
+# # #      #   full_name = input("To'liq ism familyangizni kiring: ").strip()
+# # #       #  parts = full_name.split()
+        
+# # #       #  if len(parts) >= 2:
+# # #      #      first_name = parts[0]
+# # #        #     last_name = parts[1]
+# # #        #     print(f"Ism: {first_name}")
+# # #        #     print(f"Familya: {last_name}")
+# # #     #    else:
+# # #      #       print("Iltimos, ism va familyangizni joy (space) bilan ajratib yozing.")
+# # #    # except Exception as e:
+# # #    #     print(f"Kutilmagan xatolik yuz berdi: {e}")
+
+# # # #print("Kalkulyator:", calculator(10, 0, '/'))
+# # # #split_name()
+# # # ##
+# # # ##-----------------------
+
+# # # with open("test.txt", "w") as file:
+# # #     file.write("Salom, Dunyo!\n")
+
+
+# # # with open("test.txt", "a") as file:
+# # #     file.write("Yangi qator qo'shildi.\n")
+
+# # # with open("test.txt", "r") as file:
+# # #     content = file.read()
+# # #     print("Fayl mazmuni:\n", content)
+
+
+# # # try:
+# # #     with open("yangi_fayl.txt", "x") as file:
+# # #         file.write("Faqat yangi fayl yaratish uchun.")
+# # # except FileExistsError:
+# # #         print("Fayl allaqachon mavjud!")
+
+# # ##----------------------------------------------
+
+# # try:
+# #     result = "Yoshim: " + 20  # Matn (str) va sonni (int) qo'shib bo'lmaydi
+# # except TypeError as e:
+# #     print(f"TypeError ushlandi: {e}")
+
+
+
+# ##----------------------------------------------
+
+# import json
+
+# data = {
+#     "name": "Ali",
+#     "age": 20,
+#     "skills": ["Python", "Linux"]
+# }
+
+# # JSON faylga ma'lumot yozish ('w' modi bilan)
+# with open("data.json", "w") as f:
+#     json.dump(data, f, indent=4)
+
+# # JSON fayldan ma'lumotni o'qish ('r' modi bilan)
+# with open("data.json", "r") as f:
+#     loaded_data = json.load(f)
+#     print("JSON fayldan o'qilgan ma'lumot:", loaded_data)
